@@ -1,0 +1,11 @@
+{
+  "app": "cliczikr",
+  "version": "1.0.1",
+  "versionCode": 1001,
+  "tag": "cliczikr-v1.0.1",
+  "channel": "test",
+  "prerelease": true,
+  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/cliczikr-v1.0.1/ClicZikr-v1.0.1.apk",
+  "releaseUrl": "https://github.com/museverse9/clicrore-releases/releases/tag/cliczikr-v1.0.1",
+  "publishedAt": "2026-12-16T19:11:17Z"
+}
