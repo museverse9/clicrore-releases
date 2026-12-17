@@ -1,12 +1,12 @@
 {
-  "version": "1.3.2",
-  "versionCode": 1011,
-  "tag": "cliczikr-v1.3.2",
-  "apkFile": "ClicZikr-v1.3.2.apk",
-  "apkUrl": "https://github.com/museverse9/clicrore-releases/raw/main/cliczikr/ClicZikr-v1.3.2.apk",
-  "releaseUrl": "https://github.com/museverse9/clicrore-releases/releases/tag/cliczikr-v1.3.2",
+  "version": "1.3.3",
+  "versionCode": 1012,
+  "tag": "cliczikr-v1.3.3",
+  "apkFile": "ClicZikr-v1.3.3.apk",
+  "apkUrl": "https://github.com/museverse9/clicrore-releases/raw/main/cliczikr/ClicZikr-v1.3.3.apk",
+  "releaseUrl": "https://github.com/museverse9/clicrore-releases/releases/tag/cliczikr-v1.3.3",
   "folderUrl": "https://github.com/museverse9/clicrore-releases/tree/main/cliczikr",
   "prerelease": true,
-  "notes": "ClicZikr v1.3.2 release.",
-  "updatedAt": "2026-12-17T13:07:28.471423+00:00"
+  "notes": "ClicZikr v1.3.3 release.",
+  "updatedAt": "2026-12-17T13:51:04.808199+00:00"
 }
