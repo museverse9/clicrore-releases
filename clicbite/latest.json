@@ -1,0 +1,10 @@
+{
+  "version": "0.2.4",
+  "versionCode": 9,
+  "apkFile": "ClicBite-v0.2.4.apk",
+  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicbite-v0.2.4/ClicBite-v0.2.4.apk",
+  "sha256": "a234c0669c66e485de29f3d5cec499fd91940f933985dbf6ca0dac354ffd0eb6",
+  "prerelease": false,
+  "notes": "ClicBite v0.2.4",
+  "updatedAt": "2026-12-18T03:09:44.977924+00:00"
+}
