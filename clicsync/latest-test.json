@@ -1,10 +1,10 @@
 {
-  "version": "0.2.1",
-  "versionCode": 4,
-  "apkFile": "ClicSync-v0.2.1.apk",
-  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicsync-v0.2.1/ClicSync-v0.2.1.apk",
-  "sha256": "2b197364e17dbe3904ef357e64b2a066a68c7457c4bda1b67d0fdbeaea508386",
+  "version": "0.2.2",
+  "versionCode": 5,
+  "apkFile": "ClicSync-v0.2.2.apk",
+  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicsync-v0.2.2/ClicSync-v0.2.2.apk",
+  "sha256": "33c051214f4320e7dabc87aa7abb4b512969468e1807d9cbc1e1f36853d06062",
   "prerelease": true,
-  "notes": "ClicSync v0.2.1",
-  "updatedAt": "2026-12-18T06:54:33.300876+00:00"
+  "notes": "ClicSync v0.2.2",
+  "updatedAt": "2026-12-18T07:10:15.809877+00:00"
 }
