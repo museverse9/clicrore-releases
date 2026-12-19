@@ -1,10 +1,10 @@
 {
-  "version": "0.9.9",
-  "versionCode": 41,
-  "apkFile": "ClicMessage-v0.9.9.apk",
-  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicmessage-v0.9.9/ClicMessage-v0.9.9.apk",
-  "sha256": "1d8924bb1f12090c98e2c213db94569144907c9754cdeec0b166d1c90be39ce0",
+  "version": "0.9.10",
+  "versionCode": 42,
+  "apkFile": "ClicMessage-v0.9.10.apk",
+  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicmessage-v0.9.10/ClicMessage-v0.9.10.apk",
+  "sha256": "c9425a846ab59295afeb6736d950e084e365d47f7e0b588fd12b5aac0bc83639",
   "prerelease": true,
-  "notes": "ClicMessage v0.9.9",
-  "updatedAt": "2026-12-19T12:46:57.433173+00:00"
+  "notes": "ClicMessage v0.9.10",
+  "updatedAt": "2026-12-19T13:28:11.848876+00:00"
 }
