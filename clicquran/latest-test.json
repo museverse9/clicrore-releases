@@ -1,10 +1,10 @@
 {
-  "version": "0.7.39",
-  "versionCode": 106,
-  "apkFile": "ClicQuran-v0.7.39.apk",
-  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicquran-v0.7.39/ClicQuran-v0.7.39.apk",
-  "sha256": "9613ff6b7e5dc45cead380eeb363e618e4ecdd84cf6031e02bd03ba496ca129f",
+  "version": "0.7.40",
+  "versionCode": 107,
+  "apkFile": "ClicQuran-v0.7.40.apk",
+  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicquran-v0.7.40/ClicQuran-v0.7.40.apk",
+  "sha256": "a5e1a5821e3872df1157ff98f97e3f021bb7703724d3d2ab6c5e68995b40f010",
   "prerelease": true,
-  "notes": "ClicQuran v0.7.39",
-  "updatedAt": "2026-12-18T21:01:11.331885+00:00"
+  "notes": "ClicQuran v0.7.40",
+  "updatedAt": "2026-12-19T05:03:47.288223+00:00"
 }
