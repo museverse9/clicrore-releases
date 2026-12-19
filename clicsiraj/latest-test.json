@@ -1,0 +1,10 @@
+{
+  "version": "2.3.1",
+  "versionCode": 15,
+  "apkFile": "ClicSiraj-v2.3.1.apk",
+  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicsiraj-v2.3.1/ClicSiraj-v2.3.1.apk",
+  "sha256": "dd26a1412035894ddc00df8d0a1979acb63a53f599a19279d65a7b26f5bea1fb",
+  "prerelease": true,
+  "notes": "ClicSiraj v2.3.1",
+  "updatedAt": "2026-12-19T17:42:52.011004+00:00"
+}
