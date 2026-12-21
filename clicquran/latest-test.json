@@ -1,0 +1,10 @@
+{
+  "version": "1.0.2",
+  "versionCode": 160,
+  "apkFile": "ClicQuran-v1.0.2.apk",
+  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicquran-v1.0.2/ClicQuran-v1.0.2.apk",
+  "sha256": "6e17005aa5e506e7364be85c27d4bb3edd454cb7fea511907048da93bbd93109",
+  "prerelease": true,
+  "notes": "ClicQuran v1.0.2",
+  "updatedAt": "2026-12-21T03:37:56.478304+00:00"
+}
