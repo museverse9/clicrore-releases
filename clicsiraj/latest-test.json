@@ -1,10 +1,10 @@
 {
-  "version": "3.1.0",
-  "versionCode": 30,
-  "apkFile": "ClicSiraj-v3.1.0.apk",
-  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicsiraj-v3.1.0/ClicSiraj-v3.1.0.apk",
-  "sha256": "3501706e2c63b030ac7fbde4ef0b19990d4519ab6d3736f2b7336df4834222a1",
+  "version": "3.3.0",
+  "versionCode": 32,
+  "apkFile": "ClicSiraj-v3.3.0.apk",
+  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicsiraj-v3.3.0/ClicSiraj-v3.3.0.apk",
+  "sha256": "205628aae8b95ca1720e738507f540f04d5f8a5e726a06b5995ef8f2b3346891",
   "prerelease": true,
-  "notes": "ClicSiraj v3.1.0",
-  "updatedAt": "2026-12-22T19:48:27.739569+00:00"
+  "notes": "ClicSiraj v3.3.0",
+  "updatedAt": "2026-12-23T07:12:55.083594+00:00"
 }
