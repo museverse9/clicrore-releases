@@ -4,7 +4,7 @@
   "apkFile": "ClicQuran-v1.0.87.apk",
   "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicquran-v1.0.87/ClicQuran-v1.0.87.apk",
   "sha256": "32c1e333182988b26e7555ad3e4617c79635b3db0c3bd9642dc680831e4abce2",
-  "prerelease": true,
+  "prerelease": false,
   "notes": "ClicQuran v1.0.87",
-  "updatedAt": "2026-12-24T06:37:37.409711+00:00"
+  "updatedAt": "2026-12-24T09:03:16.589995+00:00"
 }
