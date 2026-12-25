@@ -1,10 +1,10 @@
 {
-  "version": "2.2.3",
-  "versionCode": 1042,
-  "apkFile": "ClicZikr-v2.2.3.apk",
-  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/cliczikr-v2.2.3/ClicZikr-v2.2.3.apk",
-  "sha256": "d1b677885c65b140739043713ab42194aca3b6ec8413b15605081bcfeb330770",
+  "version": "2.3.3",
+  "versionCode": 1046,
+  "apkFile": "ClicZikr-v2.3.3.apk",
+  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/cliczikr-v2.3.3/ClicZikr-v2.3.3.apk",
+  "sha256": "b9c7d3da9ee9d213e00bb2370b567c0b75cc978744eda7e7f19bb22cc09fa618",
   "prerelease": true,
-  "notes": "ClicZikr v2.2.3",
-  "updatedAt": "2026-12-25T12:53:27.999096+00:00"
+  "notes": "ClicZikr v2.3.3",
+  "updatedAt": "2026-12-25T14:37:31.666894+00:00"
 }
