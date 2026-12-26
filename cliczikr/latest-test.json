@@ -4,7 +4,7 @@
   "apkFile": "ClicZikr-v2.7.2.apk",
   "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/cliczikr-v2.7.2/ClicZikr-v2.7.2.apk",
   "sha256": "ac1313e8acbbae6b01752ebccc0687997c93b91cc333ca21019ced28ff4aff77",
-  "prerelease": true,
+  "prerelease": false,
   "notes": "ClicZikr v2.7.2",
-  "updatedAt": "2026-12-26T19:52:28.125397+00:00"
+  "updatedAt": "2026-12-26T21:18:00.076035+00:00"
 }
