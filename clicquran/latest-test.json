@@ -7,7 +7,7 @@
   "aabFile": "ClicQuran-v1.3.13.aab",
   "aabUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicquran-v1.3.13/ClicQuran-v1.3.13.aab",
   "aabSha256": "5c36d2fc8737dfe398dff8de7720041dd3c1e0387231a4b459f922ba559d9081",
-  "prerelease": true,
+  "prerelease": false,
   "notes": "ClicQuran v1.3.13",
-  "updatedAt": "2026-12-27T20:54:42.598013+00:00"
+  "updatedAt": "2026-12-27T21:04:30.382804+00:00"
 }
