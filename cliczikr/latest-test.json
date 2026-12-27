@@ -4,7 +4,7 @@
   "apkFile": "ClicZikr-v2.8.4.apk",
   "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/cliczikr-v2.8.4/ClicZikr-v2.8.4.apk",
   "sha256": "d661a39c0d01e12816ae587dfb3b05388c18f1e46558525d15320c5296a5b63c",
-  "prerelease": true,
+  "prerelease": false,
   "notes": "ClicZikr v2.8.4",
-  "updatedAt": "2026-12-27T06:05:13.212987+00:00"
+  "updatedAt": "2026-12-27T06:25:34.871846+00:00"
 }
