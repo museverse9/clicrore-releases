@@ -1,10 +1,10 @@
 {
-  "version": "2.7.7",
-  "versionCode": 1075,
-  "apkFile": "ClicZikr-v2.7.7.apk",
-  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/cliczikr-v2.7.7/ClicZikr-v2.7.7.apk",
-  "sha256": "547c23c632caa1d760a4f9ab006e814199378191e44aee5486f5bce420b84481",
-  "prerelease": false,
-  "notes": "ClicZikr v2.7.7",
-  "updatedAt": "2026-12-27T03:24:25.388190+00:00"
+  "version": "2.7.9",
+  "versionCode": 1077,
+  "apkFile": "ClicZikr-v2.7.9.apk",
+  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/cliczikr-v2.7.9/ClicZikr-v2.7.9.apk",
+  "sha256": "8759d795ea67a07294b0e9903fa74991129f9e4526ff3e40b7c0486cb0b100f8",
+  "prerelease": true,
+  "notes": "ClicZikr v2.7.9",
+  "updatedAt": "2026-12-27T03:37:16.190227+00:00"
 }
