@@ -1,10 +1,10 @@
 {
-  "version": "2.1.26",
-  "versionCode": 145,
-  "apkFile": "ClicSiraj-v2.1.26.apk",
-  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicsiraj-v2.1.26/ClicSiraj-v2.1.26.apk",
-  "sha256": "0e3cdfc5bb4d13221b00f14870895ea2283e5488e80fa1818f90e9d7910880e7",
+  "version": "2.1.28",
+  "versionCode": 147,
+  "apkFile": "ClicSiraj-v2.1.28.apk",
+  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicsiraj-v2.1.28/ClicSiraj-v2.1.28.apk",
+  "sha256": "f15898bb32ec931b8f25df14ff57b800bf34dae21a9c69fb74ca2ac90cfd8fd1",
   "prerelease": true,
-  "notes": "ClicSiraj v2.1.26",
-  "updatedAt": "2026-12-28T09:14:30.738419+00:00"
+  "notes": "ClicSiraj v2.1.28",
+  "updatedAt": "2026-12-28T10:07:06.815910+00:00"
 }
