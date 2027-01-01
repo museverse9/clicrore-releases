@@ -1,13 +1,13 @@
 {
-  "version": "1.6.2",
-  "versionCode": 334,
-  "apkFile": "ClicQuran-v1.6.2.apk",
-  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicquran-v1.6.2/ClicQuran-v1.6.2.apk",
-  "sha256": "51b0a9fa1982667de5732cbf56c1f57e12c887fb89318e0b89c1560e145908fe",
-  "aabFile": "ClicQuran-v1.6.2.aab",
-  "aabUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicquran-v1.6.2/ClicQuran-v1.6.2.aab",
-  "aabSha256": "3a692362235759b6de6b2399c9d429a4f2bdf53c35e99b62bcc28c52d3e5c3a7",
+  "version": "1.6.3",
+  "versionCode": 335,
+  "apkFile": "ClicQuran-v1.6.3.apk",
+  "apkUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicquran-v1.6.3/ClicQuran-v1.6.3.apk",
+  "sha256": "ab8af27d4ddc1be0e3842a0f2b412765f342ded600778db78be288bc4d877d54",
+  "aabFile": "ClicQuran-v1.6.3.aab",
+  "aabUrl": "https://github.com/museverse9/clicrore-releases/releases/download/clicquran-v1.6.3/ClicQuran-v1.6.3.aab",
+  "aabSha256": "00b623ab63e0e89c45c46ef3a1310c10a1d964f0dca9d06db7d3599c0a40abdf",
   "prerelease": true,
-  "notes": "What's new in 1.6.2\n- Your Khatam streak now counts every day you read at least 5 minutes, just like your reading streak.\n- New streak restore: after a 5-day streak, you can restore a missed streak. Restored days keep your streak going but don't add to it, and after a restore, the next one opens from the Sunday after next.\n- A gentle reminder after Isha if you haven't read your Khatam pages that day.\n- Share cards: pick any one or two of Arabic, Urdu, Roman Arabic or Roman Urdu.",
-  "updatedAt": "2027-01-01T12:16:17.813706+00:00"
+  "notes": "ClicQuran v1.6.3",
+  "updatedAt": "2027-01-01T18:23:19.704277+00:00"
 }
